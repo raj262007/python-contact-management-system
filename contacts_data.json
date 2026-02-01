@@ -1,0 +1,18 @@
+{
+    "Pawan Singh": {
+        "phone": "7801924560",
+        "email": "pawansingh@gamil.com",
+        "address": "Daman",
+        "group": "Work",
+        "created_at": "2026-02-01T21:22:33.333528",
+        "updated_at": "2026-02-01T21:22:33.359204"
+    },
+    "Raj Pratap": {
+        "phone": "78784512649",
+        "email": "rajpratap@gamil.com",
+        "address": "Prayagraj",
+        "group": "Other",
+        "created_at": "2026-02-01T21:27:57.255316",
+        "updated_at": "2026-02-01T21:27:57.255394"
+    }
+}
